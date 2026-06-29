@@ -1,0 +1,86 @@
+{
+  "site": "example.com",
+  "total_score": 0.0,
+  "max_score": 100.0,
+  "percentage": 0.0,
+  "grade": "F",
+  "checks": [
+    {
+      "check_id": "auth-gate-detection",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 20.0,
+      "detail": "TODO: auth gate detection not yet implemented."
+    },
+    {
+      "check_id": "llms-txt-exists",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 10.0,
+      "detail": "TODO: llms.txt existence check not yet implemented."
+    },
+    {
+      "check_id": "llms-txt-size",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 5.0,
+      "detail": "TODO: llms.txt size check not yet implemented."
+    },
+    {
+      "check_id": "llms-txt-links-resolve",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 5.0,
+      "detail": "TODO: llms.txt link resolution check not yet implemented."
+    },
+    {
+      "check_id": "rendering-strategy",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 15.0,
+      "detail": "TODO: rendering strategy detection not yet implemented."
+    },
+    {
+      "check_id": "page-size-html",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 15.0,
+      "detail": "TODO: HTML page size check not yet implemented."
+    },
+    {
+      "check_id": "markdown-url-support",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 10.0,
+      "detail": "TODO: Markdown URL support check not yet implemented."
+    },
+    {
+      "check_id": "http-status-codes",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 3.0,
+      "detail": "TODO: HTTP status code check not yet implemented."
+    },
+    {
+      "check_id": "redirect-behavior",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 2.0,
+      "detail": "TODO: redirect behavior check not yet implemented."
+    },
+    {
+      "check_id": "cache-header-hygiene",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 5.0,
+      "detail": "TODO: cache header hygiene check not yet implemented."
+    },
+    {
+      "check_id": "pdf-heaviness",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 10.0,
+      "detail": "TODO: PDF heaviness check not yet implemented."
+    }
+  ]
+}

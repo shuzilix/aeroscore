@@ -1,0 +1,86 @@
+{
+  "site": "faa.gov/regulations_policies",
+  "total_score": 66.5,
+  "max_score": 100.0,
+  "percentage": 66.5,
+  "grade": "C",
+  "checks": [
+    {
+      "check_id": "auth-gate-detection",
+      "status": "pass",
+      "score": 20.0,
+      "max_score": 20.0,
+      "detail": "Root and 3 sampled deep page(s) freely accessible."
+    },
+    {
+      "check_id": "llms-txt-exists",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 10.0,
+      "detail": "Not found at any candidate. Checked: https://faa.gov/regulations_policies/llms.txt \u2192 404 (cross-host redirect), https://faa.gov/llms.txt \u2192 404 (cross-host redirect), https://faa.gov/docs/llms.txt \u2192 404 (cross-host redirect)."
+    },
+    {
+      "check_id": "llms-txt-size",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 5.0,
+      "detail": "Skipped: no llms.txt found."
+    },
+    {
+      "check_id": "llms-txt-links-resolve",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 5.0,
+      "detail": "Skipped: no llms.txt found."
+    },
+    {
+      "check_id": "rendering-strategy",
+      "status": "pass",
+      "score": 15.0,
+      "max_score": 15.0,
+      "detail": "Substantive SSR content (no framework marker): 2,208 prose chars, 12 headings, 3 prose paragraphs after stripping chrome."
+    },
+    {
+      "check_id": "page-size-html",
+      "status": "pass",
+      "score": 15.0,
+      "max_score": 15.0,
+      "detail": "raw 111,179 chars \u2192 markdown 29,078 chars (74% boilerplate removed); content starts at offset 0 (0% into doc)."
+    },
+    {
+      "check_id": "markdown-url-support",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 10.0,
+      "detail": "0/3 probed URLs returned valid Markdown."
+    },
+    {
+      "check_id": "http-status-codes",
+      "status": "pass",
+      "score": 3.0,
+      "max_score": 3.0,
+      "detail": "Non-existent path correctly returned HTTP 404 (https://faa.gov/regulations_policies/_aeroscore_aaf19803_nonexistent)."
+    },
+    {
+      "check_id": "redirect-behavior",
+      "status": "warn",
+      "score": 1.0,
+      "max_score": 2.0,
+      "detail": "HTTP\u2192HTTPS redirect present but: temporary 302 (prefer 301/308); 3 total hops (prefer 1). Location: https://faa.gov/regulations_policies."
+    },
+    {
+      "check_id": "cache-header-hygiene",
+      "status": "warn",
+      "score": 2.5,
+      "max_score": 5.0,
+      "detail": "Cache-Control: 'public, max-age=2862' \u2014 max-age=2862s (under 3600s threshold); ETag/Last-Modified present."
+    },
+    {
+      "check_id": "pdf-heaviness",
+      "status": "pass",
+      "score": 10.0,
+      "max_score": 10.0,
+      "detail": "0/308 document links are PDFs (0% ratio)."
+    }
+  ]
+}

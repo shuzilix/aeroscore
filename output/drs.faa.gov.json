@@ -1,0 +1,86 @@
+{
+  "site": "drs.faa.gov",
+  "total_score": 44.5,
+  "max_score": 100.0,
+  "percentage": 44.5,
+  "grade": "D",
+  "checks": [
+    {
+      "check_id": "auth-gate-detection",
+      "status": "pass",
+      "score": 20.0,
+      "max_score": 20.0,
+      "detail": "Root freely accessible; no deep links found to probe."
+    },
+    {
+      "check_id": "llms-txt-exists",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 10.0,
+      "detail": "Not found at any candidate. Checked: https://drs.faa.gov/llms.txt \u2192 200, https://drs.faa.gov/docs/llms.txt \u2192 200."
+    },
+    {
+      "check_id": "llms-txt-size",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 5.0,
+      "detail": "Skipped: no llms.txt found."
+    },
+    {
+      "check_id": "llms-txt-links-resolve",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 5.0,
+      "detail": "Skipped: no llms.txt found."
+    },
+    {
+      "check_id": "rendering-strategy",
+      "status": "warn",
+      "score": 7.5,
+      "max_score": 15.0,
+      "detail": "Sparse content (no framework marker): 25 prose chars, 0 headings, 0 prose paragraphs \u2014 possible partial hydration or legitimately minimal page."
+    },
+    {
+      "check_id": "page-size-html",
+      "status": "pass",
+      "score": 15.0,
+      "max_score": 15.0,
+      "detail": "raw 22,725 chars \u2192 markdown 20,385 chars (10% boilerplate removed); content starts at offset 176 (1% into doc)."
+    },
+    {
+      "check_id": "markdown-url-support",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 10.0,
+      "detail": "No internal page links found to probe for Markdown support."
+    },
+    {
+      "check_id": "http-status-codes",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 3.0,
+      "detail": "Non-existent path returned HTTP 200 \u2014 soft 404 detected (https://drs.faa.gov/_aeroscore_10e72535_nonexistent)."
+    },
+    {
+      "check_id": "redirect-behavior",
+      "status": "pass",
+      "score": 2.0,
+      "max_score": 2.0,
+      "detail": "HTTP\u2192HTTPS redirect: 301 (permanent), single-hop. Location: https://drs.faa.gov/."
+    },
+    {
+      "check_id": "cache-header-hygiene",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 5.0,
+      "detail": "Cache-Control: 'private, no-store' \u2014 no-store disables caching."
+    },
+    {
+      "check_id": "pdf-heaviness",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 10.0,
+      "detail": "Only 0 document link(s) found \u2014 fewer than 5 required to score."
+    }
+  ]
+}

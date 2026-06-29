@@ -1,0 +1,86 @@
+{
+  "site": "assist.dla.mil",
+  "total_score": 0.0,
+  "max_score": 100.0,
+  "percentage": 0.0,
+  "grade": "F",
+  "checks": [
+    {
+      "check_id": "auth-gate-detection",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 20.0,
+      "detail": "Request failed: ConnectTimeout."
+    },
+    {
+      "check_id": "llms-txt-exists",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 10.0,
+      "detail": "Not found at any candidate. Checked: https://assist.dla.mil/llms.txt \u2192 timeout, https://assist.dla.mil/docs/llms.txt \u2192 timeout."
+    },
+    {
+      "check_id": "llms-txt-size",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 5.0,
+      "detail": "Skipped: no llms.txt found."
+    },
+    {
+      "check_id": "llms-txt-links-resolve",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 5.0,
+      "detail": "Skipped: no llms.txt found."
+    },
+    {
+      "check_id": "rendering-strategy",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 15.0,
+      "detail": "Request failed: ConnectTimeout."
+    },
+    {
+      "check_id": "page-size-html",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 15.0,
+      "detail": "Request failed: ConnectTimeout."
+    },
+    {
+      "check_id": "markdown-url-support",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 10.0,
+      "detail": "Request failed: ConnectTimeout."
+    },
+    {
+      "check_id": "http-status-codes",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 3.0,
+      "detail": "Probe request failed: ConnectTimeout (https://assist.dla.mil/_aeroscore_5824da8f_nonexistent)."
+    },
+    {
+      "check_id": "redirect-behavior",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 2.0,
+      "detail": "HTTP variant unreachable \u2014 no HTTP\u2192HTTPS redirect in place."
+    },
+    {
+      "check_id": "cache-header-hygiene",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 5.0,
+      "detail": "Request failed: ConnectTimeout."
+    },
+    {
+      "check_id": "pdf-heaviness",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 10.0,
+      "detail": "Request failed: ConnectTimeout."
+    }
+  ]
+}

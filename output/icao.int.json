@@ -1,0 +1,86 @@
+{
+  "site": "icao.int",
+  "total_score": 69.0,
+  "max_score": 100.0,
+  "percentage": 69.0,
+  "grade": "C",
+  "checks": [
+    {
+      "check_id": "auth-gate-detection",
+      "status": "pass",
+      "score": 20.0,
+      "max_score": 20.0,
+      "detail": "Root and 3 sampled deep page(s) freely accessible."
+    },
+    {
+      "check_id": "llms-txt-exists",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 10.0,
+      "detail": "Not found at any candidate. Checked: https://icao.int/llms.txt \u2192 404 (cross-host redirect), https://icao.int/docs/llms.txt \u2192 404 (cross-host redirect)."
+    },
+    {
+      "check_id": "llms-txt-size",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 5.0,
+      "detail": "Skipped: no llms.txt found."
+    },
+    {
+      "check_id": "llms-txt-links-resolve",
+      "status": "na",
+      "score": 0.0,
+      "max_score": 5.0,
+      "detail": "Skipped: no llms.txt found."
+    },
+    {
+      "check_id": "rendering-strategy",
+      "status": "pass",
+      "score": 15.0,
+      "max_score": 15.0,
+      "detail": "Substantive SSR content (no framework marker): 1,881 prose chars, 3 headings, 2 prose paragraphs after stripping chrome."
+    },
+    {
+      "check_id": "page-size-html",
+      "status": "pass",
+      "score": 15.0,
+      "max_score": 15.0,
+      "detail": "raw 77,483 chars \u2192 markdown 26,625 chars (66% boilerplate removed); content starts at offset 0 (0% into doc)."
+    },
+    {
+      "check_id": "markdown-url-support",
+      "status": "fail",
+      "score": 0.0,
+      "max_score": 10.0,
+      "detail": "0/3 probed URLs returned valid Markdown."
+    },
+    {
+      "check_id": "http-status-codes",
+      "status": "pass",
+      "score": 3.0,
+      "max_score": 3.0,
+      "detail": "Non-existent path correctly returned HTTP 404 (https://icao.int/_aeroscore_2fed92b1_nonexistent)."
+    },
+    {
+      "check_id": "redirect-behavior",
+      "status": "warn",
+      "score": 1.0,
+      "max_score": 2.0,
+      "detail": "HTTP\u2192HTTPS redirect present but: 2 total hops (prefer 1). Location: https://www.icao.int/."
+    },
+    {
+      "check_id": "cache-header-hygiene",
+      "status": "pass",
+      "score": 5.0,
+      "max_score": 5.0,
+      "detail": "Cache-Control: 'max-age=86400, public' \u2014 max-age=86400s (\u22653600s threshold)."
+    },
+    {
+      "check_id": "pdf-heaviness",
+      "status": "pass",
+      "score": 10.0,
+      "max_score": 10.0,
+      "detail": "0/195 document links are PDFs (0% ratio)."
+    }
+  ]
+}
